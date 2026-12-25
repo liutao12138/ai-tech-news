@@ -8,8 +8,10 @@ AI 资讯归档仓库。每周精选 5 条最值得关注的 AI 动态，约 3 �
 ai-tech-news/
 ├── README.md            # 本文件
 ├── LICENSE
-└── digests/             # 资讯简报（按发布日期命名）
-    └── YYYY-MM-DD-<类型>.md
+├── digests/             # 资讯简报（按发布日期命名）
+│   └── YYYY-MM-DD-<类型>.md
+└── notes/               # 实测/评测记录（按发布日期命名，附图存 assets/）
+    └── YYYY-MM-DD-<主题>.md
 ```
 
 ## 命名规范
@@ -37,3 +39,4 @@ ai-tech-news/
 
 - 2026-12-25：首份周报（EIM-1 智能体行为、奖励寻求实证、混元 Hy4.1 flash、HF 投毒事件、联邦智能上限提案）
 - 2026-12-25：GitHub 有趣项目精选（freefall、sculta、mitnc、iDroid、Arke、phonebox、rust-anything、FreeHand）
+- 2026-12-25：sculta 实测记录（法兰/螺栓建模，报错教学、断言回滚、语法坑位）
