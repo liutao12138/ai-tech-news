@@ -21,6 +21,7 @@ ai-tech-news/
 | `weekly` | 近 7 天精选（约 5 条） | `2026-12-25-weekly.md` |
 | `daily` | 单日快讯 | `2026-12-25-daily.md` |
 | `monthly` | 月度回顾 | `2026-12-monthly.md` |
+| `github-picks` | GitHub 有趣/热门项目精选 | `2026-12-25-github-picks.md` |
 
 ## 简报格式约定
 
@@ -35,3 +36,4 @@ ai-tech-news/
 ## 归档历史
 
 - 2026-12-25：首份周报（EIM-1 智能体行为、奖励寻求实证、混元 Hy4.1 flash、HF 投毒事件、联邦智能上限提案）
+- 2026-12-25：GitHub 有趣项目精选（freefall、sculta、mitnc、iDroid、Arke、phonebox、rust-anything、FreeHand）
