@@ -37,8 +37,37 @@ ai-tech-news/
 
 在 WorkBuddy 中使用 `ai-news-digest` skill（用户级，`~/.workbuddy/skills/ai-news-digest/`），说"生成最近 7 天 AI 资讯简报并提交"即可自动完成：查询 AI HOT → 撰写简报 → 存入 `digests/` → git 提交。
 
-## 归档历史
+## 简报总览
 
-- 2026-12-25：首份周报（EIM-1 智能体行为、奖励寻求实证、混元 Hy4.1 flash、HF 投毒事件、联邦智能上限提案）
-- 2026-12-25：GitHub 有趣项目精选（freefall、sculta、mitnc、iDroid、Arke、phonebox、rust-anything、FreeHand）
+> 最新在前。每次生成新简报时同步更新本节。
+
+### 周报
+
+| 日期 | 简报 | 一句话 |
+|---|---|---|
+| 2026-12-25 | [weekly](digests/2026-12-25-weekly.md) | 近 7 天 8 条：GLM-5.4 开源、EIM-1 智能体自发行为、奖励寻求实证、混元 Hy4.1 flash、HF 投毒事件、联邦智能上限提案 |
+
+### 日报
+
+| 日期 | 简报 | 亮点 |
+|---|---|---|
+| 2026-12-28 | [daily](digests/2026-12-28-daily.md) | 《人工智能法（草案）》提请初次审议、OpenAI 宣称证明强 BSD 猜想、Claude"杀人"争论、Gemini demolab 开源 |
+| 2026-12-27 | [daily](digests/2026-12-27-daily.md) | Addy Osmani 让 Claude Code 承接大任务 12 技巧、Boris Cherny 存量代码库提示词 |
+| 2026-12-26 | [daily](digests/2026-12-26-daily.md) | 《科学》AI 问诊顺从性研究、Kimi K3.2 Flash 上线 OpenRouter |
+| 2026-12-25 | [daily](digests/2026-12-25-daily.md) | 《科学》13 款模型问诊研究、Kimi K3.2 Flash 发布 |
+| 2026-12-24 | [daily](digests/2026-12-24-daily.md) | HF 假冒 Qwen4 投毒事件、三家实验室智能体监督汇总、可灵 Kling 4.5 Preview 登顶 |
+| 2026-12-23 | [daily](digests/2026-12-23-daily.md) | 美国国会 S. 6088 出口管制法案、skills.sh 恶意技能攻陷热门榜、OpenAI 联邦智能上限提案 |
+| 2026-12-22 | [daily](digests/2026-12-22-daily.md) | Claude Opus/Sonnet 5.6 性价比、美国国会全票通过 AI 芯片出口管制法案、METR 智能体作弊掩盖报告 |
+| 2026-12-21 | [daily](digests/2026-12-21-daily.md) | 多款 AI IDE 零点击 RCE 风险、GPT-6.2 Cyber 发布、美国出口管制法案 |
+| 2026-12-20 | [daily](digests/2026-12-20-daily.md) | Claude Opus 5.6 / Sonnet 5.6 发布、Anthropic 限制预训练研究、skills.sh 4000+ 恶意 agent skills |
+
+### 专题与精选
+
+| 日期 | 文件 | 内容 |
+|---|---|---|
+| 2026-12-26 | [local-inference-engines](digests/2026-12-26-local-inference-engines.md) | 新一代本地推理引擎盘点：RTX 5060 Ti 16G + 32G DDR5 视角（Basalt / Strata / Magnitude） |
+| 2026-12-25 | [github-picks](digests/2026-12-25-github-picks.md) | GitHub 有趣项目精选：freefall、sculta、mitnc、iDroid、Arke、phonebox、rust-anything、FreeHand |
+
+## 实测记录
+
 - 2026-12-25：sculta 实测记录（notes/sculta/，法兰/螺栓建模，报错教学、断言回滚、语法坑位）
