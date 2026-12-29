@@ -72,3 +72,4 @@ ai-tech-news/
 ## 实测记录
 
 - 2026-12-25：sculta 实测记录（notes/sculta/，法兰/螺栓建模，报错教学、断言回滚、语法坑位）
+- 2026-12-29：Basalt v0.12.0 升级与 Glimmer 配置优化（[notes/basalt/](notes/basalt/2026-12-29-v0.12.0-升级与Glimmer配置优化.md)，qwen4 +7%、Glimmer 240K + int8 + `kv-resident: host`）
