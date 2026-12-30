@@ -51,6 +51,7 @@ ai-tech-news/
 
 | 日期 | 简报 | 亮点 |
 |---|---|---|
+| 2026-12-30 | [daily](digests/2026-12-30-daily.md) | 中国 AI 企业向华为昇腾集结、谷歌披露 Gemini 4 代码被窃、字节 Seed 发布 SeedWorld 1.0 Preview 世界模型 |
 | 2026-12-29 | [daily](digests/2026-12-29-daily.md) | Sand.ai 开源 482B 视频基座 MAGI-2、Waymo 获宾州批准完全自动驾驶、OpenAI 超万亿美元估值上市预期、腾讯混元 Hypa 物理智能体框架 |
 | 2026-12-28 | [daily](digests/2026-12-28-daily.md) | 《人工智能法（草案）》提请初次审议、OpenAI 宣称证明强 BSD 猜想、Claude"杀人"争论、Gemini demolab 开源 |
 | 2026-12-27 | [daily](digests/2026-12-27-daily.md) | Addy Osmani 让 Claude Code 承接大任务 12 技巧、Boris Cherny 存量代码库提示词 |
