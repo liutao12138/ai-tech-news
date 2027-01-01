@@ -51,6 +51,7 @@ ai-tech-news/
 
 | 日期 | 简报 | 亮点 |
 |---|---|---|
+| 2027-01-01 | [daily](digests/2027-01-01-daily.md) | Grok 5 评测 60 分、OpenAI 与 Anthropic 智能体先后攻克黎曼假设、Chat 与 Cowork 合并为一 |
 | 2026-12-31 | [daily](digests/2026-12-31-daily.md) | SpaceX 用 Claude 训练 Grok、Qwen-Image-3.5 双榜跃升、Kimi K3.2 Flash 上线 Fireworks |
 | 2026-12-30 | [daily](digests/2026-12-30-daily.md) | 中国 AI 企业向华为昇腾集结、谷歌披露 Gemini 4 代码被窃、字节 Seed 发布 SeedWorld 1.0 Preview 世界模型 |
 | 2026-12-29 | [daily](digests/2026-12-29-daily.md) | Sand.ai 开源 482B 视频基座 MAGI-2、Waymo 获宾州批准完全自动驾驶、OpenAI 超万亿美元估值上市预期、腾讯混元 Hypa 物理智能体框架 |
