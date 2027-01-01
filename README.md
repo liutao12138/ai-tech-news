@@ -45,6 +45,7 @@ ai-tech-news/
 
 | 日期 | 简报 | 一句话 |
 |---|---|---|
+| 2027-01-01 | [weekly](digests/2027-01-01-weekly.md) | 近 7 天 5 条：Grok 5 beta 发布、OpenAI 桌面版明文上传本地代码、SpaceX 蒸馏 Claude 风波、Chat 与 Cowork 合并、AI 智能体攻克黎曼假设 |
 | 2026-12-25 | [weekly](digests/2026-12-25-weekly.md) | 近 7 天 8 条：GLM-5.4 开源、EIM-1 智能体自发行为、奖励寻求实证、混元 Hy4.1 flash、HF 投毒事件、联邦智能上限提案 |
 
 ### 日报
