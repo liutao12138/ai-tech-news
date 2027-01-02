@@ -52,6 +52,7 @@ ai-tech-news/
 
 | 日期 | 简报 | 亮点 |
 |---|---|---|
+| 2027-01-02 | [daily](digests/2027-01-02-daily.md) | OpenAI 桌面版关闭隐私开关仍明文上传本地代码、GitHub issue 一手复现凭据外传、SpaceXSI 开放 Grok 5 beta 申请 |
 | 2027-01-01 | [daily](digests/2027-01-01-daily.md) | Grok 5 评测 60 分、OpenAI 与 Anthropic 智能体先后攻克黎曼假设、Chat 与 Cowork 合并为一 |
 | 2026-12-31 | [daily](digests/2026-12-31-daily.md) | SpaceX 用 Claude 训练 Grok、Qwen-Image-3.5 双榜跃升、Kimi K3.2 Flash 上线 Fireworks |
 | 2026-12-30 | [daily](digests/2026-12-30-daily.md) | 中国 AI 企业向华为昇腾集结、谷歌披露 Gemini 4 代码被窃、字节 Seed 发布 SeedWorld 1.0 Preview 世界模型 |
